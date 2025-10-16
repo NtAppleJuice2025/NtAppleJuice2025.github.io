@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>8080FF</corfondo>
+        <corbanda>2CD2E0</corbanda>
+        <cornavega>FF53A9</cornavega>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>HERRAIENTAS INTERACTIVAS</titulo>
+        <subtitulo>TECNOLOGIAS</subtitulo>
+        <autor>ANDREA PEÑA JAVIER</autor>
+        <informe>0</informe>
+        <botonson>0</botonson>
+        <maximizar>0</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >CORRECTO</correcto>
+        <incorrecto son="" modo="1" >INCORRECTO</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>3</tipo>
+              <imaxe>IMAGEN.jpg</imaxe>
+              <filas>4</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>1</forma>
+        </paxina>
+        <paxina id="2" >
+              <tipo>3</tipo>
+              <imaxe>IMAGEN.jpg</imaxe>
+              <filas>4</filas>
+              <columnas>4</columnas>
+              <reixa>1</reixa>
+            <forma>1</forma>
+        </paxina>
+        <paxina id="3" >
+              <tipo>4</tipo>
+              <modo>1</modo>
+              <sopa enun="Cultivar plantas sin suelo.">hidroponía</sopa>
+              <sopa enun="Material sin nutrientes para raíces.">inerte</sopa>
+              <sopa enun="Salida del exceso de agua.">drenaje</sopa>
+              <sopa enun="Tanque de solución nutritiva.">reservorio</sopa>
+              <sopa enun="Gas vital para las raíces.">oxígeno</sopa>
+              <sopa enun="Sustrato volcánico liviano.">perlita</sopa>
+              <sopa enun="Aportar aire a la solución.">oxigenación</sopa>
+              <sopa enun="Minerales que nutren las plantas.">nutrientes</sopa>
+              <enunciado>1</enunciado>
+              <colorea>1</colorea>
+              <cadro>1</cadro>
+        </paxina>
+        <paxina id="4" >
+              <tipo>7</tipo>
+              <fondocaixa1>Una_ventaja_es_el</fondocaixa1>
+              <fondocaixa2>Un_ejemplo_de_cultivo_</fondocaixa2>
+              <caixa1>Elementos naturales</caixa1>
+              <caixa2>Elementos artificiales</caixa2>
+              <mini caixa="1">agua.jpg</mini>
+              <mini caixa="2">bomba_aire.jpg</mini>
+              <mini caixa="1">luz_solar.jpg</mini>
+              <mini caixa="2">solucion_n.jpg</mini>
+              <mini caixa="1">raiz.jpg</mini>
+              <mini caixa="2">tubos_pvc.jpg</mini>
+              <cfondo>8080FF</cfondo>
+              <cadro>1</cadro>
+              <modo></modo>
+        </paxina>
+        <paxina id="5" >
+              <tipo>13</tipo>
+              <imaxe>cultivo_hidroponico.jpg</imaxe>
+              <unir texto="La hidroponía es">una técnica de cultivo</unir>
+              <unir texto="En lugar de tierra se ">utiliza perlita, grava</unir>
+              <unir texto="Los nutrientes se ">disuelven</unir>
+              <unir texto="Una ventaja es el">ahorro de espacio</unir>
+              <unir texto="Un ejemplo de cultivo ">son las lechugas</unir>
+        </paxina>
+        <paxina id="6" >
+              <tipo>10</tipo>
+              <cabeceira>¿Cuáles son los elementos artificiales en la hidroponía?</cabeceira>
+              <imaxe>cultivo_hidroponico.jpg</imaxe>
+              <pregunta res="Una técnica de cultivo sin suelo.">¿Qué es la hidroponía?</pregunta>
+              <pregunta res="Sustratos como fibra de coco o perlita.">¿Qué se usa en lugar de tierra?</pregunta>
+              <pregunta res="En agua con minerales.">¿Dónde se disuelven los nutrientes?</pregunta>
+              <pregunta res="Ahorra agua y espacio.">¿Qué ventaja tiene la hidroponía?</pregunta>
+        </paxina>
+        <paxina id="7" >
+              <tipo>24</tipo>
+              <cabeceira>¿Cuáles son los elementos artificiales en la hidroponía?</cabeceira>
+              <imaxe>cultivo_hidroponico.jpg</imaxe>
+              <etiqueta imaxe="agua.jpg" texto="agua">0</etiqueta>
+              <etiqueta imaxe="tubos_pvc.jpg" texto="tubos pvc">1</etiqueta>
+              <etiqueta imaxe="luz_solar.jpg" texto="luz">0</etiqueta>
+              <etiqueta imaxe="raiz.jpg" texto="raiz">0</etiqueta>
+              <etiqueta imaxe="solucion_n.jpg" texto="solu">1</etiqueta>
+              <etiqueta imaxe="bomba_aire.jpg" texto="bomba de aire">1</etiqueta>
+              <cfondo>FB849B</cfondo>
+        </paxina>
+        <paxina id="8" >
+              <tipo>1</tipo>
+              <imaxe>cultivo_hidroponico.jpg</imaxe>
+              <texto>¿Qué es la hidroponía?</texto>
+              <resp texto="La hidroponía no utiliza tierra, sino agua y nutrientes." valor="0">Un método de cultivo que usa tierra.</resp>
+              <resp texto="¡Muy bien! 🌱 La hidroponía permite cultivar plantas sin suelo, aprovechando soluciones nutritivas." valor="1">Una técnica de cultivo sin suelo, usando agua y nutrientes.</resp>
+              <resp texto="No exactamente. Aunque el agua es importante, la hidroponía se enfoca en cultivar plantas, no en almacenarla." valor="0">Un sistema para almacenar agua.</resp>
+              <resp texto="Los fertilizantes se usan en hidroponía, pero no son la técnica en sí." valor="0">Un tipo de fertilizante natural.</resp>
+        </paxina>
+        <paxina id="9" >
+              <tipo>4</tipo>
+              <modo>1</modo>
+              <sopa enun="Cultivar plantas sin suelo.">hidroponía</sopa>
+              <sopa enun="Material sin nutrientes para raíces.">inerte</sopa>
+              <sopa enun="Salida del exceso de agua.">drenaje</sopa>
+              <sopa enun="Tanque de solución nutritiva.">reservorio</sopa>
+              <sopa enun="Gas vital para las raíces.">oxígeno</sopa>
+              <sopa enun="Sustrato volcánico liviano.">perlita</sopa>
+              <sopa enun="Aportar aire a la solución.">oxigenación</sopa>
+              <sopa enun="Minerales que nutren las plantas.">nutrientes</sopa>
+              <enunciado>1</enunciado>
+              <colorea>1</colorea>
+              <cadro>1</cadro>
+        </paxina>
+        <paxina id="10" >
+              <tipo>7</tipo>
+              <caixa1>Elementos naturales</caixa1>
+              <caixa2>Elementos artificiales</caixa2>
+              <mini caixa="1">agua.jpg</mini>
+              <mini caixa="2">bomba_aire.jpg</mini>
+              <mini caixa="1">luz_solar.jpg</mini>
+              <mini caixa="2">solucion_n.jpg</mini>
+              <mini caixa="1">raiz.jpg</mini>
+              <mini caixa="2">tubos_pvc.jpg</mini>
+              <cfondo>8080FF</cfondo>
+              <cadro>1</cadro>
+              <modo></modo>
+        </paxina>
+        <paxina id="11" >
+              <tipo>13</tipo>
+              <unir texto="La hidroponía es">una técnica de cultivo</unir>
+              <unir texto="En lugar de tierra se ">utiliza perlita, grava</unir>
+              <unir texto="Los nutrientes se ">disuelven</unir>
+              <unir texto="Una ventaja es el">ahorro de espacio</unir>
+              <unir texto="Un ejemplo de cultivo ">son las lechugas</unir>
+        </paxina>
+        <paxina id="12" >
+              <tipo>10</tipo>
+              <imaxe>cultivo_hidroponico.jpg</imaxe>
+              <pregunta res="Una técnica de cultivo sin suelo.">¿Qué es la hidroponía?</pregunta>
+              <pregunta res="Sustratos como fibra de coco o perlita.">¿Qué se usa en lugar de tierra?</pregunta>
+              <pregunta res="En agua con minerales.">¿Dónde se disuelven los nutrientes?</pregunta>
+              <pregunta res="Ahorra agua y espacio.">¿Qué ventaja tiene la hidroponía?</pregunta>
+        </paxina>
+        <paxina id="13" >
+              <tipo>24</tipo>
+              <cabeceira>¿Cuáles son los elementos artificiales en la hidroponía?</cabeceira>
+              <etiqueta imaxe="agua.jpg" texto="agua">0</etiqueta>
+              <etiqueta imaxe="tubos_pvc.jpg" texto="tubos pvc">1</etiqueta>
+              <etiqueta imaxe="luz_solar.jpg" texto="luz">0</etiqueta>
+              <etiqueta imaxe="raiz.jpg" texto="raiz">0</etiqueta>
+              <etiqueta imaxe="solucion_n.jpg" texto="solu">1</etiqueta>
+              <etiqueta imaxe="bomba_aire.jpg" texto="bomba de aire">1</etiqueta>
+              <cfondo>FB849B</cfondo>
+        </paxina>
+        <paxina id="14" >
+              <tipo>1</tipo>
+              <imaxe>cultivo_hidroponico.jpg</imaxe>
+              <texto>¿Qué es la hidroponía?</texto>
+              <resp texto="La hidroponía no utiliza tierra, sino agua y nutrientes." valor="0">Un método de cultivo que usa tierra.</resp>
+              <resp texto="¡Muy bien! 🌱 La hidroponía permite cultivar plantas sin suelo, aprovechando soluciones nutritivas." valor="1">Una técnica de cultivo sin suelo, usando agua y nutrientes.</resp>
+              <resp texto="No exactamente. Aunque el agua es importante, la hidroponía se enfoca en cultivar plantas, no en almacenarla." valor="0">Un sistema para almacenar agua.</resp>
+              <resp texto="Los fertilizantes se usan en hidroponía, pero no son la técnica en sí." valor="0">Un tipo de fertilizante natural.</resp>
+        </paxina>
+    </libro>
+</lim>
